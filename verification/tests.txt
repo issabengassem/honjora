@@ -1,0 +1,14 @@
+
+Running 9 tests using 2 workers
+
+  ok 1 tests\game.spec.ts:4:1 › four distinct timed passages per reciter (886ms)
+  ok 2 tests\access.spec.ts:3:1 › accessibility (10.3s)
+  ok 4 tests\library.spec.ts:6:1 › full chapter catalog covers each reader (19ms)
+  ok 5 tests\library.spec.ts:18:1 › favourites, bilingual search, seek, speed, repeat and skip (2.6s)
+  ok 3 tests\game.spec.ts:19:1 › seeding and progression (15.6s)
+  ok 6 tests\player.spec.ts:4:1 › Ali Jaber queue, pause, lock and next appearance (2.6s)
+  ok 7 tests\game.spec.ts:43:1 › listen and keyboard (6.8s)
+  ok 8 tests\game.spec.ts:66:3 › finish 16 (20.7s)
+  ok 9 tests\game.spec.ts:66:3 › finish 32 (38.3s)
+
+  9 passed (1.4m)

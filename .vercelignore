@@ -1,0 +1,7 @@
+.checks/
+.env*
+verification/
+test-results/
+stream-results/
+tests/
+*.tsbuildinfo

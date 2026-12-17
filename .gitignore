@@ -1,0 +1,14 @@
+node_modules
+.next
+test-results
+next-env.d.ts
+*.tsbuildinfo
+
+stream-results
+.checks/
+.vercel/
+.env*
+!.env.example
+verification/counter-artifacts/
+verification/final-tests.txt
+verification/native.txt
